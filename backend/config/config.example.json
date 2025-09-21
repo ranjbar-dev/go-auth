@@ -1,0 +1,17 @@
+{
+    "telegram": {
+        "bot_token": "8328703420:AAFk1u82XLTgLHqVU4uT-RH7M-t-8RtBmUI"
+    },
+    "server": {
+        "host": "127.0.0.1",
+        "port": "8080",
+        "debug": true
+    },
+    "sqlite": {
+        "dsn": "./sqlite.db"
+    },
+    "front": {
+        "path": "../front/.output/public",
+        "url": "https://auth.nshub.net"
+    }
+}
